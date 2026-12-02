@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.6.0] - 2026-12-02
+
+### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
+- **Unified `sovereign-telemetry` SST Integration**:
+  - Wired unified `sovereign-telemetry` SST engine into `bastion` firewall daemon, XDP telemetry, and fleet reporting.
+  - Published static Musl `x86_64` and portable `glibc` `x86_64` binaries dual-signed under `4E428019A109578B`.
+
+---
+
 ## [1.5.0] - 2026-11-27
 
 ### Wire-Speed Driver-Mode eBPF/XDP Engine & Universal 3D Reality Crucible (`SOVEREIGN-CHANGELOG-E2E-01`)

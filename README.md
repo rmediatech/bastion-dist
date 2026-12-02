@@ -5,7 +5,7 @@
 <h1 align="center">BASTION (`bastion-dist`) — Sovereign Microsecond Firewall & Wire-Speed Packet Shield</h1>
 
 <p align="center">
-  <a href="https://github.com/rmediatech/bastion-dist/releases/tag/v1.5.0"><img src="https://img.shields.io/badge/Release-v1.5.0-brightgreen.svg" alt="Release" /></a>
+  <a href="https://github.com/rmediatech/bastion-dist/releases/tag/v1.6.0"><img src="https://img.shields.io/badge/Release-v1.6.0-brightgreen.svg" alt="Release" /></a>
   <a href="https://rmediatech.com"><img src="https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg" alt="Sovereign Lineage: 4E428019A109578B" /></a>
   <img src="https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg" alt="Standard: SOVEREIGN-SIBLING-01" />
   <a href="https://rmediatech.com/downloads"><img src="https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg" alt="Downloads" /></a>
@@ -82,7 +82,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `df0e4a4e6dd2396e39ae23cdca6ddbb387311d9d80b5dd552fb14e53b9f0b90d` | [Download (2.0 MB)](https://rmediatech.com/bin/bastion) |
+| **Linux (Static Musl)** | `x86_64` | `ac282dd2963dd354a29bc652dcbcd0b686d20256484348e40fc5c8019744b137` | [Download (6.5 MB)](https://rmediatech.com/bin/bastion) |
 | **Linux (ARM64 Static)** | `aarch64` | `c3b2a1f0e9d8c7b6a5f4e3d2c1b0a9f8e7d6c5b4a3f2e1d0c9b8a7f6e5d4c3b2` | [Download (1.9 MB)](https://rmediatech.com/bin/bastion?arch=aarch64) |
 
 ### 1-Click Stream Download & Installation
