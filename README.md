@@ -90,10 +90,14 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 # 1-Click Stream Install
 curl -sSL https://rmediatech.com/install/bastion | sh
 
-# Or Direct Binary Download
+# Or Direct Binary Download (CLI + Daemon)
 curl -sSL https://rmediatech.com/bin/bastion -o bastion
-chmod +x bastion
-sudo mv bastion /usr/local/bin/
+curl -sSL https://rmediatech.com/bin/bastion-daemon -o bastion-daemon
+chmod +x bastion bastion-daemon
+sudo mv bastion bastion-daemon /usr/local/bin/
+
+# Start the background firewall daemon (required before running bastion CLI commands)
+sudo bastion-daemon &
 ```
 
 ### Cryptographic Provenance Verification (`SOVEREIGN-SIGN-01`)
