@@ -33,7 +33,7 @@ bastion --version
 
 Every release binary of Bastion is cryptographically sealed with the official RMediaTech Sovereign Release Signing Key:
 * **Key ID**: `4E428019A109578B`
-* **Signer**: `Rick Walker (Sovereign Release Signing Key) <rick@rmediatech.com>`
+* **Signer**: `RMediaTech LLC (Sovereign Release Signing Key) <rick@rmediatech.com>`
 
 ```bash
 # 1. Import Public Release Key
@@ -50,7 +50,7 @@ gpg --verify bastion.asc /usr/local/bin/bastion
 ```text
 gpg: Signature made Tue 10 Nov 2026 09:54:00 AM EST
 gpg:                using EDDSA key 6BC8DA5E7F1B8B49BE5CD70A4E428019A109578B
-gpg: Good signature from "Rick Walker (Sovereign Release Signing Key) <rick@rmediatech.com>" [ultimate]
+gpg: Good signature from "RMediaTech LLC (Sovereign Release Signing Key) <rick@rmediatech.com>" [ultimate]
 ```
 
 ---
