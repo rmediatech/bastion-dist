@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://github.com/rmediatech/bastion-dist/releases/tag/v1.6.0"><img src="https://img.shields.io/badge/Release-v1.6.0-brightgreen.svg" alt="Release" /></a>
   <a href="https://rmediatech.com"><img src="https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg" alt="Sovereign Lineage: 4E428019A109578B" /></a>
-  <img src="https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg" alt="Standard: SOVEREIGN-SIBLING-01" />
   <a href="https://rmediatech.com/downloads"><img src="https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg" alt="Downloads" /></a>
   <a href="docs/06_BASTION_GUIDE_CRUCIBLE_EMPIRICAL_AUDIT.md"><img src="https://img.shields.io/badge/Reality%20Crucible-360%2B%20Passed%20(100%25)-success.svg" alt="Crucible Tests" /></a>
   <img src="https://img.shields.io/badge/Platform-Linux%20(Musl%20Static)-blue.svg" alt="Platform" />
@@ -173,13 +172,9 @@ Bastion supports universal structured projections across all query and telemetry
 
 ---
 
-## 🤝 Universal Sovereign Sibling Bloodline (`SOVEREIGN-SIBLING-01`)
+## 🔐 Tamper-Evident Provenance & Authenticated Ingress
 
-Every compiled `bastion` release binary embeds the immutable Sovereign Lineage Watermark (`4E428019A109578B`) and canary token preimage. When sibling solutions (`propylea`, `phylax`, `vigil`, `optic`, `vox`, `conduit`) interface with Bastion over local UDS sockets or mesh links, they execute a constant-time HMAC-SHA256 challenge-response handshake ($\le 60$s anti-replay window):
-
-* **Instant Dynamic Whitelisting**: Authenticated siblings automatically receive unthrottled bandwidth allocations, exemption from volumetric packet rate-limits, and zero-tarpit passage through kernel eBPF drop maps.
-* **Autonomous Fleet Governance**: Governed via [`sovereign-sibling`](../sovereign-sibling) and the `sibling` CLI, permitting instant authorization, quarantine, or revocation.
-
+Every release binary is built deterministically with embedded cryptographic build provenance and dual-signed (`SHA256SUMS` + OpenPGP) so operators can verify binary authenticity before execution. Service-to-service endpoints support constant-time HMAC-authenticated ingress with anti-replay protection.
 ---
 
 ## 🧪 The Tri-Dimensional Reality Crucible (`SOVEREIGN-REALITY-3D-01`)
@@ -198,7 +193,7 @@ We permanently reject superficial mocks. `bastion` is tempered across a **Tri-Di
    - Resilient against hardware Wi-Fi adapter disconnects, rfkill hardware state changes, burst packet jitter, and sudden dirty power cuts with zero state corruption.
 
 ```bash
-# Verify cryptographic provenance canary via Aletheia
+# Verify cryptographic release provenance
 $ aletheia scan /path/to/bastion
 
 # Verify detached OpenPGP signature
