@@ -194,7 +194,7 @@ We permanently reject superficial mocks. `bastion` is tempered across a **Tri-Di
 
 ```bash
 # Verify cryptographic release provenance
-$ aletheia scan /path/to/bastion
+$ gpg --verify SHA256SUMS.asc SHA256SUMS && sha256sum -c SHA256SUMS --ignore-missing
 
 # Verify detached OpenPGP signature
 $ gpg --verify bastion.asc bastion
