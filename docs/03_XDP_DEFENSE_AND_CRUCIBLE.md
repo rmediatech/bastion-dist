@@ -39,5 +39,5 @@ All checks were executed against a live interface running `bastion-daemon` in `x
 ## Cross-Platform `x86_64` Verification (`v2.1.0`)
 
 - **Arch Linux (`7.2.11-arch1-1`, `glibc`):** Armed in `xdp=driver` mode; verified `ping`, `status`, `/24` CIDR `block`, `rules`, and `unblock`.
-- **Alpine Linux (`7.3.7-1-virt`, `musl`):** Armed in `xdp=driver` mode with zero `glibc` dependencies; verified `ping`, `status`, `/24` CIDR `block`, `rules`, and `unblock`.
+- **Alpine Linux (`7.3.7-1-virt`, `static-linux`):** Armed in `xdp=driver` mode with zero `glibc` dependencies; verified `ping`, `status`, `/24` CIDR `block`, `rules`, and `unblock`.
 - **Windows Server 2022 (`10.0.20348`, `wfp+windivert`):** Live Crucible confirmed `port_scan` slow-scan auto-ban (`12` ports @ `0.5s`), `icmp_flood` (`500 pps`), `udp_flood` (`1000 pps`), `/24` CIDR block with `/32` WFP allowlist precedence (`100%` attacker drop, `0%` allowlisted host loss), and `rules.json` persistence across daemon restart.

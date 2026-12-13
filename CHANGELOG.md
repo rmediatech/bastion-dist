@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **UDP & ICMPv4 Flood Auto-Ban (`--udp-pps-limit 200`, `--icmp-pps-limit 50`):** Added per-source 1-second PPS rate tracking for UDP and ICMPv4 packets with automatic TTL banning (`udp_flood`, `icmp_flood`).
 - **Atomic Rule Persistence (`--rules-file /var/lib/bastion/rules.json`):** Permanent manual `allow` and `block` CIDR rules survive `bastion-daemon` restarts.
 - **Windows Hybrid Engine (`wfp+windivert`):** Native Windows Filtering Platform kernel CIDR filters paired with WinDivert L3/L4 flood/scan/invalid-TCP inspection and Named Pipe (`\\.\pipe\bastion`) CLI IPC (`wfp`-only fallback if `WinDivert.dll` is absent).
-- **Live Verification:** Confirmed 100% attacker drop and 0% allowlisted host loss across slow port scans, ICMPv4 floods, UDP floods, `/24` CIDR blocks with `/32` allowlist precedence, and daemon restart persistence on Linux (`Debian`, `Arch`, `Alpine musl`) and Windows Server 2022.
+- **Live Verification:** Confirmed 100% attacker drop and 0% allowlisted host loss across slow port scans, ICMPv4 floods, UDP floods, `/24` CIDR blocks with `/32` allowlist precedence, and daemon restart persistence on Linux (`Debian`, `Arch`, `Alpine static-linux`) and Windows Server 2022.
 
 ## [2.0.0] - 2026-12-12
 

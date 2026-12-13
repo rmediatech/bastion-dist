@@ -10,7 +10,7 @@
 - **Linux:** Executes directly inside the NIC driver queue (`DRV_MODE` with automatic `SKB_MODE` fallback) via eBPF XDP to drop blocklisted IPs/CIDRs, invalid TCP scans, slow and fast port scans, SYN floods, UDP floods, and ICMPv4 floods before packets reach the kernel network stack.
 - **Windows:** Runs as a **WFP + WinDivert hybrid** (`wfp+windivert`, with automatic `wfp`-only fallback if `WinDivert.dll` is absent), enforcing kernel-level Windows Filtering Platform CIDR filters alongside real-time L3/L4 flood, scan, and malformed-TCP inspection.
 
-> **Platform Scope:** Live-verified on `x86_64` across **Debian/Ubuntu**, **Arch Linux**, **Alpine Linux (`musl`)**, and **Windows Server 2022 (`x86_64`)**; `aarch64` Linux static binaries are also provided.
+> **Platform Scope:** Live-verified on `x86_64` across **Debian/Ubuntu**, **Arch Linux**, **Alpine Linux (`static-linux`)**, and **Windows Server 2022 (`x86_64`)**; `aarch64` Linux static binaries are also provided.
 
 ---
 
