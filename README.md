@@ -50,3 +50,10 @@ Download from [`GitHub Releases`](https://github.com/rmediatech/bastion-dist/rel
 - [04 — CLI & Operations Reference](./docs/04_CLI_AND_OPERATIONS.md)
 - [Security Policy](./SECURITY.md)
 - [Changelog](./CHANGELOG.md)
+
+
+---
+
+## 🛡️ License & Provenance
+
+Dual-licensed under [MIT](LICENSE-MIT) OR [Apache-2.0](LICENSE-APACHE). Copyright © 2026 RMediaTech LLC. Cryptographically sealed by RMediaTech LLC (`4E428019A109578B`).
