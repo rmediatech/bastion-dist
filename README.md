@@ -33,12 +33,12 @@ Download from [`GitHub Releases`](https://github.com/rmediatech/bastion-dist/rel
 
 | Artifact | Arch | SHA-256 |
 |---|---|---|
-| `bastion-2.1.0-x86_64-unknown-linux-musl` | `x86_64` | `bc13456470849e812bfc7782df32d4dbcadccb9240f3482dcd0ab3232cb7f892` |
-| `bastion-daemon-2.1.0-x86_64-unknown-linux-musl` | `x86_64` | `9a3ae9d748dec9e2d2771ae20f9264052d0863146b68f432fe82cb92c2868f40` |
-| `bastion-2.1.0-aarch64-unknown-linux-musl` | Linux `aarch64` | `c7ad30317bc3b3da27c5c691b48f2a12003d4cf3b4ced332cd5b05e7a87048c8` |
-| `bastion-daemon-2.1.0-aarch64-unknown-linux-musl` | Linux `aarch64` | `2c5f6db3602d3de0f3df6eb0b33a20c5f31266e3ae6c29498041df42f9103d3f` |
-| `bastion-2.1.0-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `5b9415334a1ca55d47decbc85d5581172ddf05f89f351e5f417c7e4fe3cc7aaf` |
-| `bastion-daemon-2.1.0-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `eb4621ed635c949db0187a7dae00cda2cfdbc068bc0701e99d6fbd6540d425ea` |
+| `bastion-2.1.0-x86_64-unknown-linux-musl` | `x86_64` | `d96d1b9a9593e532f79967143459d9daa41caebd2ce72e6f9d94a9e5feac0547` |
+| `bastion-daemon-2.1.0-x86_64-unknown-linux-musl` | `x86_64` | `adfc11a179958277e9de13faab5a5e70ce914abdd3841a1b85571064a2f23f7a` |
+| `bastion-2.1.0-aarch64-unknown-linux-musl` | Linux `aarch64` | `e0c976a59f8f2bea9eb6ca8a4b488e490e547aed1c86b98d1d5f3658e72cdb76` |
+| `bastion-daemon-2.1.0-aarch64-unknown-linux-musl` | Linux `aarch64` | `694ff8cafe2dda9521ba9e55a7c71e3f8206c636f0a516d5abbfef110e4809ae` |
+| `bastion-2.1.0-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `e92aa4a21e71a4a3763a30623e6322efbb88b5baefee340204e8fde030da6c8a` |
+| `bastion-daemon-2.1.0-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `0cd0d3a056ac11af74cfc0dbe149cffd4b80cc847a4bfa3f623c2254a27eefbc` |
 
 ---
 
