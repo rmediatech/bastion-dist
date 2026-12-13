@@ -78,3 +78,16 @@ bastion unblock 198.51.100.0/24
 # Machine-readable JSON output
 bastion --json status
 ```
+
+---
+
+## 4. Windows Quickstart (`x86_64`)
+
+1. Download `bastion-daemon-2.1.0-x86_64-pc-windows-gnu.exe` and `bastion-2.1.0-x86_64-pc-windows-gnu.exe` (plus `.sha256` / `.asc`), and optionally place `WinDivert.dll` + `WinDivert64.sys` alongside `bastion-daemon.exe` for full L3/L4 flood/scan auto-banning (`wfp+windivert` mode; without them it runs in `wfp` kernel CIDR mode).
+2. Run in an elevated PowerShell / Administrator prompt:
+
+```powershell
+.\bastion-daemon.exe --allow 192.0.2.10 --rules-file C:\ProgramData\bastion\rules.json
+.\bastion.exe status
+.\bastion.exe block 203.0.113.0/24 --secs 3600
+```
