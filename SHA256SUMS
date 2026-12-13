@@ -1,2 +1,4 @@
-ac282dd2963dd354a29bc652dcbcd0b686d20256484348e40fc5c8019744b137  bastion-v1.6.0-linux-x86_64
-94b5481d804e65193baa84dd63b9c3c22a4fb0c4a80b83e42477154ba2e85421  bastion-v1.6.0-linux-x86_64-gnu
+c4b7ba68859f6691055772d4aef2a02b5b8601590f64e9ea97119da5cc356b9c  bastion-2.0.0-x86_64-unknown-linux-musl
+4317fd1f116df52b2875d52f935b26fc82bdedffa2c6fcc6bdb9ccc3c885dc56  bastion-2.0.0-aarch64-unknown-linux-musl
+4165d0e8959fabb53be8b028f516514bf0b585e89b7a8df76631f093a111712d  bastion-daemon-2.0.0-x86_64-unknown-linux-musl
+f657d4e45c3a4f0de288fa59cd0f465450c85316623734e233173c28c57b479f  bastion-daemon-2.0.0-aarch64-unknown-linux-musl

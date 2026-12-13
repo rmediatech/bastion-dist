@@ -7,14 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [1.6.0] - 2026-12-02
+## [2.0.0] - 2026-12-12
 
-### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
-- **Unified `sovereign-telemetry` SST Integration**:
-  - Wired unified `sovereign-telemetry` SST engine into `bastion` firewall daemon, XDP telemetry, and fleet reporting.
-  - Published static Musl `x86_64` and portable `glibc` `x86_64` binaries dual-signed under `4E428019A109578B`.
+### Rocky III Total Teardown & Rebuild — Pure L3/L4 XDP Kernel Firewall
 
----
+- **Torn down:** removed 14-crate sprawl (~40,000 lines incl. `airspace`, `airspace_lab`, `forge`, `recon`, `ffi`, `libpcap` C-FFI, dead `next.rmediatech.com` remote signaling, and 19k-line `utils/`). Old state preserved at tag `pre-teardown-1.6.0`.
+- **Rebuilt (4 lean crates, static-pie `musl` binaries):**
+  - `bastion-daemon` (1.6 MB) embeds compiled `bastion-ebpf` (5.1 KB) directly — single standalone binary, zero `.so` dependencies.
+  - Real autonomous kernel XDP defense: invalid TCP flag detection (Xmas/NULL/SYN+FIN/SYN+RST), 1s sliding-window SYN flood & port-scan auto-banning with TTL expiry, IPv4/IPv6 blocklists, and operator allowlisting.
+  - Verified live in the Red Crucible (`citadel-kali` -> `citadel-vm1`): `nmap -sX`, `nmap -sS`, and `hping3` SYN flood all triggered instant XDP auto-bans and 100% packet drop while allowlisted `192.168.122.1` stayed at 0% loss.
 
 ## [1.5.0] - 2026-11-27
 
