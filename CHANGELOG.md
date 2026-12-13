@@ -7,15 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.1.0] - 2026-12-13
+
+### CIDR LpmTrie, Slow Port-Scan Window, UDP/ICMP Flood Auto-Ban & Rule Persistence
+
+- **`[eBPF/Kernel]` `LpmTrie` CIDR Maps (`ALLOW_V4`, `BLOCK_V4`, `BLOCK_V6`)**: Replaced `/32`-only `HashMap` lookups with kernel `LpmTrie` longest-prefix matching (`bastion block 203.0.113.0/24`, `bastion allow 192.0.2.0/24`). Allowlist lookup runs before blocklist so an allowlisted host `/32` stays reachable even if its surrounding `/24` is blocked.
+- **`[eBPF/Kernel]` Slow Port-Scan Window (`--scan-window-secs 60`)**: Decoupled `scan_window_ns` from the 1-second `syn_window_ns` in `SourceTrack`, catching slow probes (e.g., 12 ports spaced 0.5s apart) that previously slipped past the 1-second window.
+- **`[eBPF/Kernel]` UDP & ICMP Flood Auto-Ban (`--udp-pps-limit 200`, `--icmp-pps-limit 50`)**: Added `FLOOD_TRACK` per-source 1-second PPS counters for UDP and ICMPv4 packets with automatic TTL banning (`udp_flood`, `icmp_flood`).
+- **`[Daemon]` Atomic JSON Rule Persistence (`--rules-file /var/lib/bastion/rules.json`)**: Manual `allow` and `block` CIDR rules survive `bastion-daemon` restarts via atomic temp-file + rename persistence.
+- **Empirical Verification (Live XDP Crucible)**: Live tests confirmed 100% attacker drop + 0% allowlisted host loss on slow port scan (`port_scan`), ICMP flood (`500 pps`), UDP flood (`1000 pps`), CIDR `/24` block with `/32` allowlist precedence, and rule persistence across daemon restart.
+
 ## [2.0.0] - 2026-12-12
 
 ### Rocky III Total Teardown & Rebuild — Pure L3/L4 XDP Kernel Firewall
 
-- **Torn down:** removed 14-crate sprawl (~40,000 lines incl. `airspace`, `airspace_lab`, `forge`, `recon`, `ffi`, `libpcap` C-FFI, dead `next.rmediatech.com` remote signaling, and 19k-line `utils/`). Old state preserved at tag `pre-teardown-1.6.0`.
+- **Torn down:** removed 14-crate sprawl (~40,000 lines incl. `airspace`, `airspace_lab`, `forge`, `recon`, `ffi`, `libpcap` C-FFI, and 19k-line `utils/`). Old state preserved at tag `pre-teardown-1.6.0`.
 - **Rebuilt (4 lean crates, static-pie `musl` binaries):**
   - `bastion-daemon` (1.6 MB) embeds compiled `bastion-ebpf` (5.1 KB) directly — single standalone binary, zero `.so` dependencies.
   - Real autonomous kernel XDP defense: invalid TCP flag detection (Xmas/NULL/SYN+FIN/SYN+RST), 1s sliding-window SYN flood & port-scan auto-banning with TTL expiry, IPv4/IPv6 blocklists, and operator allowlisting.
-  - Verified live in the Red Crucible (`citadel-kali` -> `citadel-vm1`): `nmap -sX`, `nmap -sS`, and `hping3` SYN flood all triggered instant XDP auto-bans and 100% packet drop while allowlisted `192.168.122.1` stayed at 0% loss.
+  - Verified live in the Red Crucible: `nmap -sX`, `nmap -sS`, and `hping3` SYN flood all triggered instant XDP auto-bans and 100% packet drop while the allowlisted management host stayed at 0% loss.
 
 ## [1.5.0] - 2026-11-27
 
