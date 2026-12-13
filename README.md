@@ -5,9 +5,11 @@
 ![Static Binary](https://img.shields.io/badge/build-static%20linux-orange)
 ![XDP](https://img.shields.io/badge/kernel-eBPF%20XDP-red)
 
-**Pure L3/L4 eBPF XDP Kernel Firewall.**
+**Pure L3/L4 eBPF XDP Kernel Firewall for Linux (`x86_64` & `aarch64`).**
 
 Bastion executes directly inside the Linux NIC driver queue (`DRV_MODE` with automatic `SKB_MODE` fallback) to drop blocklisted IPs/CIDRs, invalid TCP scans, slow and fast port scans, SYN floods, UDP floods, and ICMPv4 floods before packets ever reach the kernel network stack or user space.
+
+> **Platform Scope:** Bastion requires a Linux kernel with eBPF/XDP support (`x86_64` live-verified on Debian/Ubuntu, Arch Linux, and Alpine Linux `musl`; `aarch64` static `musl` binaries also provided). Windows and macOS are not supported.
 
 ---
 

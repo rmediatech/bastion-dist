@@ -33,3 +33,12 @@ All checks were executed against a live interface running `bastion-daemon` in `x
    - Restarting `bastion-daemon` reloaded the permanent `/24` rule automatically from `rules.json`.
 5. **Invalid TCP Flags & SYN Flood (`v2.0.0` baseline carried forward):**
    - Invalid TCP flag frames dropped silently (`invalid_tcp`); SYN flood auto-banned (`syn_flood`).
+
+---
+
+## Cross-Distro `x86_64` Verification (`v2.1.0`)
+
+The identical static `x86_64-unknown-linux-musl` binaries were also verified live across diverse Linux distributions and C libraries:
+
+- **Arch Linux (`7.2.11-arch1-1`, `glibc`):** Armed in `xdp=driver` mode; verified `ping`, `status`, `/24` CIDR `block`, `rules`, and `unblock`.
+- **Alpine Linux (`7.3.7-1-virt`, `musl`):** Armed in `xdp=driver` mode with zero `glibc` dependencies; verified `ping`, `status`, `/24` CIDR `block`, `rules`, and `unblock`.
