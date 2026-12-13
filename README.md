@@ -2,19 +2,19 @@
 
 ![Version](https://img.shields.io/badge/version-v2.1.0-blue)
 ![Architecture](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64-green)
-![Static Musl](https://img.shields.io/badge/build-static%20musl-orange)
+![Static Binary](https://img.shields.io/badge/build-static%20linux-orange)
 ![XDP](https://img.shields.io/badge/kernel-eBPF%20XDP-red)
 
 **Pure L3/L4 eBPF XDP Kernel Firewall.**
 
-Bastion executes directly inside the Linux NIC driver queue (`XDP_FLAGS_DRV_MODE` with automatic `SKB_MODE` fallback) to drop blocklisted IPs/CIDRs, invalid TCP scans, slow and fast port scans, SYN floods, UDP floods, and ICMPv4 floods before packets ever reach `sk_buff` or user space.
+Bastion executes directly inside the Linux NIC driver queue (`DRV_MODE` with automatic `SKB_MODE` fallback) to drop blocklisted IPs/CIDRs, invalid TCP scans, slow and fast port scans, SYN floods, UDP floods, and ICMPv4 floods before packets ever reach the kernel network stack or user space.
 
 ---
 
 ## Key Capabilities (`v2.1.0`)
 
-- **Zero-Dependency Static `musl` Binaries:** `bastion-daemon` embeds the compiled `bpfel-unknown-none` XDP bytecode directly — no LLVM, clang, or `.so` runtime dependencies on target hosts.
-- **`LpmTrie` CIDR Filtering:** Block or allowlist whole prefixes (`203.0.113.0/24`) or hosts (`/32`, `/128`). Allowlist lookups execute before blocklists so management hosts remain reachable.
+- **Zero-Dependency Static Binaries:** Ships as two standalone Linux executables (`bastion-daemon` and `bastion`) with the compiled XDP kernel program embedded directly — no external toolchains or `.so` runtime dependencies on target hosts.
+- **Longest-Prefix CIDR Filtering:** Block or allowlist whole prefixes (`203.0.113.0/24`) or hosts (`/32`, `/128`). Allowlist lookups execute before blocklists so management hosts remain reachable.
 - **Autonomous Kernel Auto-Bans:**
   - **SYN Flood:** Per-source 1s rate limit (`--syn-pps-limit 50`).
   - **Slow & Fast Port Scans:** Configurable sliding window (`--scan-ports-limit 10`, `--scan-window-secs 60`).
@@ -26,7 +26,7 @@ Bastion executes directly inside the Linux NIC driver queue (`XDP_FLAGS_DRV_MODE
 
 ## Verified Release Artifacts (`v2.1.0`)
 
-Download from [`rmediatech.com/static/bin/`](https://rmediatech.com/static/bin/) and verify with [`SOVEREIGN_RELEASE_KEY.asc`](./SOVEREIGN_RELEASE_KEY.asc) (`4E428019A109578B`) and [`SHA256SUMS`](./SHA256SUMS):
+Download from [`GitHub Releases`](https://github.com/rmediatech/bastion-dist/releases/tag/v2.1.0) or [`rmediatech.com/static/bin/`](https://rmediatech.com/static/bin/) and verify with [`SOVEREIGN_RELEASE_KEY.asc`](./SOVEREIGN_RELEASE_KEY.asc) (`4E428019A109578B`) and [`SHA256SUMS`](./SHA256SUMS):
 
 | Artifact | Arch | SHA-256 |
 |---|---|---|

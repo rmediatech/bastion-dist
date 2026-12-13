@@ -1,6 +1,6 @@
 # 01 — Quickstart
 
-**Bastion 2.1.0** is a standalone, zero-cloud **L3/L4 eBPF XDP kernel firewall** for Linux. It ships as two static `musl` binaries (`bastion-daemon` and `bastion`) with the compiled eBPF bytecode embedded directly inside `bastion-daemon`.
+**Bastion 2.1.0** is a standalone, zero-cloud **L3/L4 eBPF XDP kernel firewall** for Linux. It ships as two static binaries (`bastion-daemon` and `bastion`) with the XDP kernel program embedded directly inside `bastion-daemon`.
 
 ---
 
@@ -53,7 +53,7 @@ sudo bastion-daemon \
   --rules-file /var/lib/bastion/rules.json
 ```
 
-`bastion-daemon` automatically attempts **Native Driver Mode (`XDP_FLAGS_DRV_MODE`)** and falls back to **Generic SKB Mode (`XDP_FLAGS_SKB_MODE`)** if the NIC driver does not support native XDP.
+`bastion-daemon` automatically attempts **Native Driver Mode (`DRV_MODE`)** and falls back to **Generic SKB Mode (`SKB_MODE`)** if the NIC driver does not support native XDP.
 
 ---
 
@@ -66,7 +66,7 @@ bastion status
 # List active bans and allowlisted CIDRs
 bastion rules
 
-# Block an abusive /24 prefix for 1 hour (persisted if permanent)
+# Block an abusive /24 prefix for 1 hour
 bastion block 203.0.113.0/24 --secs 3600
 
 # Permanently block a hostile CIDR (saved to rules.json)

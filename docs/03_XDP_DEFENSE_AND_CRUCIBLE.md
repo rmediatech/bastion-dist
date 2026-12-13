@@ -1,6 +1,6 @@
 # 03 — XDP Defense & Empirical Verification
 
-Bastion 2.1.0 is verified against live adversarial traffic in an isolated virtualized testbed (attacker VM probing an armed defender VM over `virtio_net` in **Driver XDP Mode**).
+Bastion 2.1.0 is verified against live adversarial traffic in an isolated virtualized testbed in **Driver XDP Mode**.
 
 ---
 
@@ -17,9 +17,9 @@ Bastion 2.1.0 is verified against live adversarial traffic in an isolated virtua
 
 ---
 
-## Live Crucible Verification Summary (`v2.1.0`)
+## Live Verification Summary (`v2.1.0`)
 
-All checks were executed against a live `virtio_net` interface running `bastion-daemon` in `xdp=driver` mode with `--allow 192.0.2.1`:
+All checks were executed against a live interface running `bastion-daemon` in `xdp=driver` mode with `--allow 192.0.2.1`:
 
 1. **Slow Port Scan (`12` TCP ports spaced `0.5s` apart, `6s` total):**
    - Triggered `port_scan` auto-ban on the attacker `/32`.
@@ -31,5 +31,5 @@ All checks were executed against a live `virtio_net` interface running `bastion-
 4. **CIDR Block (`/24`) + Allowlist Precedence + Restart Persistence:**
    - `bastion block 198.51.100.0/24` blocked all hosts in `/24` (**100% loss**) while an allowlisted `/32` inside the same prefix retained **0% loss**.
    - Restarting `bastion-daemon` reloaded the permanent `/24` rule automatically from `rules.json`.
-5. **TCP Xmas / SYN Stealth / SYN Flood (`v2.0.0` baseline carried forward):**
+5. **Invalid TCP Flags & SYN Flood (`v2.0.0` baseline carried forward):**
    - Invalid TCP flag frames dropped silently (`invalid_tcp`); SYN flood auto-banned (`syn_flood`).
