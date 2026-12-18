@@ -1,6 +1,6 @@
-# Bastion (`v2.1.0`)
+# Bastion (`v2.1.1`)
 
-![Version](https://img.shields.io/badge/version-v2.1.0-blue)
+![Version](https://img.shields.io/badge/version-v2.1.1-blue)
 ![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20Windows-green)
 ![Architecture](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64-green)
 ![Kernel](https://img.shields.io/badge/kernel-eBPF%20XDP%20%7C%20WFP%2BWinDivert-red)
@@ -14,7 +14,7 @@
 
 ---
 
-## Key Capabilities (`v2.1.0`)
+## Key Capabilities (`v2.1.1`)
 
 - **Zero-Dependency Static Binaries:** Ships as two standalone Linux executables (`bastion-daemon` and `bastion`) with the compiled XDP kernel program embedded directly — no external toolchains or `.so` runtime dependencies on target hosts.
 - **Longest-Prefix CIDR Filtering:** Block or allowlist whole prefixes (`203.0.113.0/24`) or hosts (`/32`, `/128`). Allowlist lookups execute before blocklists so management hosts remain reachable.
@@ -27,18 +27,18 @@
 
 ---
 
-## Verified Release Artifacts (`v2.1.0`)
+## Verified Release Artifacts (`v2.1.1`)
 
-Download from [`GitHub Releases`](https://github.com/rmediatech/bastion-dist/releases/tag/v2.1.0) or [`rmediatech.com/static/bin/`](https://rmediatech.com/static/bin/) and verify with [`SOVEREIGN_RELEASE_KEY.asc`](./SOVEREIGN_RELEASE_KEY.asc) (`4E428019A109578B`) and [`SHA256SUMS`](./SHA256SUMS):
+Download from [`GitHub Releases`](https://github.com/rmediatech/bastion-dist/releases/tag/v2.1.1) or [`rmediatech.com/static/bin/`](https://rmediatech.com/static/bin/) and verify with [`SOVEREIGN_RELEASE_KEY.asc`](./SOVEREIGN_RELEASE_KEY.asc) (`4E428019A109578B`) and [`SHA256SUMS`](./SHA256SUMS):
 
 | Artifact | Arch | SHA-256 |
 |---|---|---|
-| `bastion-2.1.0-x86_64-unknown-linux-musl` | `x86_64` | `d96d1b9a9593e532f79967143459d9daa41caebd2ce72e6f9d94a9e5feac0547` |
-| `bastion-daemon-2.1.0-x86_64-unknown-linux-musl` | `x86_64` | `adfc11a179958277e9de13faab5a5e70ce914abdd3841a1b85571064a2f23f7a` |
-| `bastion-2.1.0-aarch64-unknown-linux-musl` | Linux `aarch64` | `e0c976a59f8f2bea9eb6ca8a4b488e490e547aed1c86b98d1d5f3658e72cdb76` |
-| `bastion-daemon-2.1.0-aarch64-unknown-linux-musl` | Linux `aarch64` | `694ff8cafe2dda9521ba9e55a7c71e3f8206c636f0a516d5abbfef110e4809ae` |
-| `bastion-2.1.0-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `e92aa4a21e71a4a3763a30623e6322efbb88b5baefee340204e8fde030da6c8a` |
-| `bastion-daemon-2.1.0-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `0cd0d3a056ac11af74cfc0dbe149cffd4b80cc847a4bfa3f623c2254a27eefbc` |
+| `bastion-2.1.1-x86_64-unknown-linux-musl` | `x86_64` | `d96d1b9a9593e532f79967143459d9daa41caebd2ce72e6f9d94a9e5feac0547` |
+| `bastion-daemon-2.1.1-x86_64-unknown-linux-musl` | `x86_64` | `adfc11a179958277e9de13faab5a5e70ce914abdd3841a1b85571064a2f23f7a` |
+| `bastion-2.1.1-aarch64-unknown-linux-musl` | Linux `aarch64` | `e0c976a59f8f2bea9eb6ca8a4b488e490e547aed1c86b98d1d5f3658e72cdb76` |
+| `bastion-daemon-2.1.1-aarch64-unknown-linux-musl` | Linux `aarch64` | `694ff8cafe2dda9521ba9e55a7c71e3f8206c636f0a516d5abbfef110e4809ae` |
+| `bastion-2.1.1-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `e92aa4a21e71a4a3763a30623e6322efbb88b5baefee340204e8fde030da6c8a` |
+| `bastion-daemon-2.1.1-x86_64-pc-windows-gnu.exe` | Windows `x86_64` | `0cd0d3a056ac11af74cfc0dbe149cffd4b80cc847a4bfa3f623c2254a27eefbc` |
 
 ---
 

@@ -1,6 +1,2 @@
-d96d1b9a9593e532f79967143459d9daa41caebd2ce72e6f9d94a9e5feac0547  bastion-2.1.0-x86_64-unknown-linux-musl
-adfc11a179958277e9de13faab5a5e70ce914abdd3841a1b85571064a2f23f7a  bastion-daemon-2.1.0-x86_64-unknown-linux-musl
-e0c976a59f8f2bea9eb6ca8a4b488e490e547aed1c86b98d1d5f3658e72cdb76  bastion-2.1.0-aarch64-unknown-linux-musl
-694ff8cafe2dda9521ba9e55a7c71e3f8206c636f0a516d5abbfef110e4809ae  bastion-daemon-2.1.0-aarch64-unknown-linux-musl
-e92aa4a21e71a4a3763a30623e6322efbb88b5baefee340204e8fde030da6c8a  bastion-2.1.0-x86_64-pc-windows-gnu.exe
-0cd0d3a056ac11af74cfc0dbe149cffd4b80cc847a4bfa3f623c2254a27eefbc  bastion-daemon-2.1.0-x86_64-pc-windows-gnu.exe
+9c2b1ef31a4d6eac1d47e5cd018abe0f7c787add1d84c9165b084dc61c70f879  bastion-2.1.1-x86_64-unknown-linux-musl
+3fbc096eff2f5376c2b3a19b8ab69bcde776fb4d8b2f9c0a4422914e78b20acf  bastion-2.1.1-x86_64-pc-windows-gnu.exe

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+
+## [2.1.1] - 2026-12-17
+
+- **Sovereign PAL Integration:** Migrated bastion-daemon monotonic clock to zero-libc sovereign-pal; dual-signed musl Linux & Windows x86_64 binaries.
+
 ## [2.1.0] - 2026-12-13
 
 ### CIDR Filtering, Slow Port-Scan Window, UDP/ICMP Flood Auto-Ban & Rule Persistence
