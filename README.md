@@ -49,6 +49,12 @@ Download from [`GitHub Releases`](https://github.com/rmediatech/bastion-dist/rel
 - [Security Policy](./SECURITY.md)
 - [Changelog](./CHANGELOG.md)
 
+---
+
+## 📦 Verified Downloads, Companions & XDP Wire Receipts
+
+* **OS-Auto-Detected Signed Binaries:** Grab dual-signed (`4E428019A109578B`) Linux Musl & Windows `.exe` builds—plus optional `sovereign-telemetry` (`v0.2.1`) and `sovereign-ledger` (`v0.3.0`) CLI companions—at [rmediatech.com/downloads](https://rmediatech.com/downloads).
+* **Live XDP `scapy` Siege (`v2.1.2`):** Verified in XDP `driver` mode against `LAND`, Xmas (`FPU`), Null, `SYN+FIN`, out-of-bounds `URG`, and 15-port `SYN` scans (`12 invalid_tcp`, `1 port_scan` auto-ban, `6 blocklist` drops)—follow-up attacker connections dropped at XDP while allowlisted traffic continued at `200 OK`.
 
 ---
 
