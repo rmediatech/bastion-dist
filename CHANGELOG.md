@@ -10,9 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.1.2] - 2026-12-23
 
-- **UDS IPC Hardening:** Enforced `0o600` socket permissions, bounded concurrency semaphore, and read/write timeouts on `bastion-daemon` control IPC.
-- **IPv6 `ALLOW_V6` Parity:** Fixed `ALLOW_V6` longest-prefix allowlist evaluation parity with IPv4 so allowlisted IPv6 hosts survive surrounding `/64`/`/48` bans.
-- **Empirical Verification:** Full workspace + binary/IPC crucible tests passed; live XDP driver-mode crucible on Ubuntu 24.04 dropped `scapy` Xmas-flag (`FPU`) packets (`invalid_tcp`) and auto-banned `nmap -sS` port scans (`port_scan`) while preserving allowlisted traffic.
+* **Control socket (`UDS`) hardening**: Locked `bastion-daemon`'s Unix socket to `0o600`, added a concurrency semaphore, and enforced read/write timeouts so a stalled client can't hang IPC.
+* **IPv6 `ALLOW_V6` parity**: Fixed longest-prefix allowlist evaluation for IPv6 so allowlisted `/128` or `/64` hosts stay reachable when a surrounding `/48` or `/32` is banned.
+* **What we threw at it**: Workspace + binary/IPC crucible tests; live XDP driver-mode test on Ubuntu 24.04 dropped `scapy` Xmas-flag (`FPU`) packets (`invalid_tcp`) and auto-banned an `nmap -sS` port scan (`port_scan`) while keeping allowlisted traffic flowing.
 
 ## [2.1.1] - 2026-12-17
 
