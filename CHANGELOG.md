@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ---
 
 
+## [2.1.2] - 2026-12-23
+
+- **UDS IPC Hardening:** Enforced `0o600` socket permissions, bounded concurrency semaphore, and read/write timeouts on `bastion-daemon` control IPC.
+- **IPv6 `ALLOW_V6` Parity:** Fixed `ALLOW_V6` longest-prefix allowlist evaluation parity with IPv4 so allowlisted IPv6 hosts survive surrounding `/64`/`/48` bans.
+- **Empirical Verification:** Full workspace + binary/IPC crucible tests passed; live XDP driver-mode crucible on Ubuntu 24.04 dropped `scapy` Xmas-flag (`FPU`) packets (`invalid_tcp`) and auto-banned `nmap -sS` port scans (`port_scan`) while preserving allowlisted traffic.
+
 ## [2.1.1] - 2026-12-17
 
 - **Sovereign PAL Integration:** Migrated bastion-daemon monotonic clock to zero-libc sovereign-pal; dual-signed musl Linux & Windows x86_64 binaries.
