@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * **Control socket (`UDS`) hardening**: Locked `bastion-daemon`'s Unix socket to `0o600`, added a concurrency semaphore, and enforced read/write timeouts so a stalled client can't hang IPC.
 * **IPv6 `ALLOW_V6` parity**: Fixed longest-prefix allowlist evaluation for IPv6 so allowlisted `/128` or `/64` hosts stay reachable when a surrounding `/48` or `/32` is banned.
-* **What we threw at it**: Workspace + binary/IPC crucible tests; live XDP driver-mode test on Ubuntu 24.04 dropped `scapy` Xmas-flag (`FPU`) packets (`invalid_tcp`) and auto-banned an `nmap -sS` port scan (`port_scan`) while keeping allowlisted traffic flowing.
+* **What we threw at it**: Workspace + binary/IPC crucible tests; live XDP driver-mode test on Ubuntu 24.04 dropped `scapy` Xmas-flag (`FPU`) packets (`invalid_tcp`) and auto-banned an `nmap -sS` port scan (`port_scan`) while keeping allowlisted traffic flowing. Dual-signed Linux Musl & Windows `.exe` binaries (`4E428019A109578B`) plus optional `sovereign-telemetry` (`v0.2.1`) and `sovereign-ledger` (`v0.3.0`) CLI companions are available at `https://rmediatech.com/downloads`.
 
 ## [2.1.1] - 2026-12-17
 
