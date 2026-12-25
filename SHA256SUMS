@@ -1,2 +1,12 @@
-9c2b1ef31a4d6eac1d47e5cd018abe0f7c787add1d84c9165b084dc61c70f879  bastion-2.1.1-x86_64-unknown-linux-musl
-3fbc096eff2f5376c2b3a19b8ab69bcde776fb4d8b2f9c0a4422914e78b20acf  bastion-2.1.1-x86_64-pc-windows-gnu.exe
+32bea2ba4612ffde9ebaffeaedaf16be2516127af198a6f560e287e1d953227e  bastion-2.1.2-x86_64-pc-windows-gnu.exe
+dd609169a62a6abdefe2c5bd5ef3837cf6cdd699a43018cb3154c5296f1f8f52  bastion-2.1.2-x86_64-pc-windows-gnu.exe.asc
+f70c9e0fd6f19d9044265a8b293eebcdc6ed6ea403c966e2e15e29caed318e3f  bastion-2.1.2-x86_64-pc-windows-gnu.exe.sha256
+0333c395a6b97e664ac29e07f0b9a822063176e115f2c2ed8320df94581058ff  bastion-2.1.2-x86_64-unknown-linux-musl
+39e0e7dfa2edd9d428ecb4f0ff46dd1dc8b6a63f18d5d5d595abddaf117cb8cb  bastion-2.1.2-x86_64-unknown-linux-musl.asc
+b5ac1692831f37b69d79244ef07263e5d9f8a586579ab10f408dd2818cb570d1  bastion-2.1.2-x86_64-unknown-linux-musl.sha256
+8133c7eeb06f15ffe1e9e3f653c8388cd8a15a7f91ef6d0142204ea448e22739  bastion-daemon-2.1.2-x86_64-pc-windows-gnu.exe
+04e2e218c062c758e59742fdcd4064c0822ad6fb497a49fe952eb0e0077582bc  bastion-daemon-2.1.2-x86_64-pc-windows-gnu.exe.asc
+33861336fcfa45089bbaf791ba7821db8e73fac24cc967fef5d3c05844f45138  bastion-daemon-2.1.2-x86_64-pc-windows-gnu.exe.sha256
+a6a3414ddf10af10e71ce78c5dbfecff623d669b15ac62042a4c91cd45837a5d  bastion-daemon-2.1.2-x86_64-unknown-linux-musl
+7b6e5b96c7fdf3233c4dc75f718dd49d1963bc5e660718b5db84ce5ffca315d0  bastion-daemon-2.1.2-x86_64-unknown-linux-musl.asc
+719302e6960f37f79b9d6d9be42a7b5673ab7c1c96b045e63ea3842c4171cd78  bastion-daemon-2.1.2-x86_64-unknown-linux-musl.sha256
